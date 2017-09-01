@@ -232,4 +232,4 @@
 </tbody>
 </table>
 <div><strong><big>Conclusion</big></strong></div>
-<p style="text-align: justify;">In 10G network application, 10G SFP+ module plays an important role. As a reliable and qualified fiber optics supplier, FS.COM provides various Cisco compatible modules, such as Cisco SFP modules, Cisco 10G SFP+ modules, Cisco 10GBASE-T SFP+ modules and so on. For more details, please visit our site.</p>``
+<p style="text-align: justify;">In 10G network application, 10G SFP+ module plays an important role. As a reliable and qualified fiber optics supplier, FS.COM provides various Cisco compatible modules, such as Cisco SFP modules, Cisco 10G SFP+ modules, Cisco 10GBASE-T SFP+ modules and so on. For more details, please visit our site.</p>
