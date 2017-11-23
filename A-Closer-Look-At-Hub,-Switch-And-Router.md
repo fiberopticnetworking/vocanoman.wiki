@@ -30,4 +30,4 @@
 </ul>
 <div style="text-align: center;"><img class="aligncenter wp-image-225" src="http://qingcai.fomsn.com/wp-content/uploads/sites/126/2017/09/hub-switch-and-router-in-a-network.jpg" alt="hub, switch and router in a network" width="506" height="253" /></div>
 <div><strong><big>Conclusion</big></strong></div>
-<p style="text-align: justify;">For home network deployment, switch and router are used more commonly, especially PoE switch and wireless router. I hope after reading this article, you can have a better understanding of hub, switch and router. FS.COM provides network cable with multiple lengths and colors for your network cabling. Also, you can find quality PoE switch here for your PoE devices. For more details, you can visit our site.</p>
+<p style="text-align: justify;">For home network deployment, switch and router are used more commonly, especially PoE switch and wireless router. I hope after reading this article, you can have a better understanding of hub, switch and router.</p>
