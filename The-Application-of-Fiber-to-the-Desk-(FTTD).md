@@ -19,5 +19,5 @@
 <p style="text-align: center;">Optical cable Vs. RJ45 Ethernet cable</p>
 
 <div><strong><big>Conclusion</big></strong></div>
-<p style="text-align: justify;">FTTD is a high-bandwidth solution that expands the traditional fiber backbone system by running fiber directly to desktops. FTTD is a horizontal wiring option that pushes the available bandwidth beyond 10G. It is an intriguing, underestimated and overlooked way to create a beneficial system that is expandable and performance-driven. The optical cable, fiber optic wall plate, PoE media converter and some other fiber optics used in FTTD are available in FS.COM. For more details, you can visit our site.</p>
+<p style="text-align: justify;">FTTD is a high-bandwidth solution that expands the traditional fiber backbone system by running fiber directly to desktops. FTTD is a horizontal wiring option that pushes the available bandwidth beyond 10G. It is an intriguing, underestimated and overlooked way to create a beneficial system that is expandable and performance-driven.</p>
 <p style="text-align: justify;">Originally published at: http://www.fiber-optical-networking.com/application-fiber-desk-fttd.html</p>
