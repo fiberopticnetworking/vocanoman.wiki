@@ -27,4 +27,4 @@
 
 <div style="text-align: center;"><img class="aligncenter size-full wp-image-171" src="http://qingcai.fomsn.com/wp-content/uploads/sites/126/2017/07/modem-and-router-in-home-network.jpg" alt="modem and router in home network" width="405" height="354" /></div>
 <div><strong><big>Conclusion</big></strong></div>
-<p style="text-align: justify;">Modem and router are two of the most common components in home network. Though the two devices may look similar, they each serve a difference purpose. I hope this article can make the functions of the two devices easier to understand. FS.COM can provide high quality rj45 cable for your home network building and there are different types to meet your requirement, such as shielded cat5e cable, cat6 utp cable, Cat7 patch cable and so on. For more details, please visit our site.</p>
+<p style="text-align: justify;">Modem and router are two of the most common components in home network. Though the two devices may look similar, they each serve a difference purpose. I hope this article can make the functions of the two devices easier to understand.</p>
