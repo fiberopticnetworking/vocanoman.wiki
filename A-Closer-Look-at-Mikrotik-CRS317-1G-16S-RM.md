@@ -19,6 +19,4 @@
 
 <div style="text-align: center;"><img class="aligncenter wp-image-213" src="http://qingcai.fomsn.com/wp-content/uploads/sites/126/2017/09/cabling-solution-for-Mikrotik-CRS317-1G-16SRM.png" alt="cabling solution for Mikrotik CRS317-1G-16S+RM" width="551" height="142" /></div>
 <div><strong><big>Conclusion</big></strong></div>
-<p style="text-align: justify;">With several shining points and reasonable price, Mikrotik CRS317-1G-16S+RM has very good market prospects. For transceiver and cable used with Mikrotik CRS317-1G-16S+RM, you can come to FS.COM, which can promise the quality and provide custom service. For more details, you can visit www.fs.com.</p>
-
-</div>
+<p style="text-align: justify;">With several shining points and reasonable price, Mikrotik CRS317-1G-16S+RM has very good market prospects. For transceiver and cable used with Mikrotik CRS317-1G-16S+RM, you can come to FS.COM, which can promise the quality and provide custom service.</p>
