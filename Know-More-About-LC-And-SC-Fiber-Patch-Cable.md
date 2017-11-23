@@ -15,4 +15,4 @@
 <p style="text-align: center;"><a href="http://www.fs.com/products/40275.html"><img class="aligncenter wp-image-316" src="http://qingcai.fomsn.com/wp-content/uploads/sites/126/2017/11/LC-to-SC-cable.png" alt="LC to SC cable" width="526" height="293" /></a></p>
 
 <h2>Conclusion</h2>
-<p style="text-align: justify;">As the demand for higher bandwidth is increasing, fiber patch cable is commonly used in network deployment. Both LC patch cable and SC patch cable are designed to achieve such a kind of transmission, and they have their own advantages. What’s more, LC to SC fiber patch cable is also available to realize the transmission between devices y=terminated with LC and SC connector.</p>
+<p style="text-align: justify;">As the demand for higher bandwidth is increasing, fiber patch cable is commonly used in network deployment. Both LC patch cable and SC patch cable are designed to achieve such a kind of transmission, and they have their own advantages. What’s more, LC to SC fiber patch cable is also available to realize the transmission between devices terminated with LC and SC connector.</p>
