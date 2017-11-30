@@ -1,0 +1,24 @@
+<p style="text-align: justify;">We know that router plays an important role when building home network. It provides IP addresses to devices on your network as well as to route traffic to and from the internet. However, router usually has four Ethernet ports (LAN ports). That means you can only connect four network devices to the router via Ethernet cable. Is there any method to add more Ethernet ports? Of course, Ethernet switch can do that. This article will recommend several cheap 8 port Gigabit switches for you.</p>
+
+<h2>Cheap 8 port Gigabit Switch Recommendation 1—TP-Link TL-SG108 Switch</h2>
+<p style="text-align: justify;">TP-Link TL-SG108 8 port <a href="https://www.fs.com/c/1g-switches-3255">Gigabit switch</a> is featured with eight 10/100/1000Mbps ports. It utilizes the latest innovative energy-efficient technologies that can greatly expand your network capacity with much less power. It costs about $24.99. TP-Link TL-SG108 switch is an eco-friendly solution for your home network.</p>
+<p style="text-align: center;"><img class="aligncenter wp-image-334" src="http://qingcai.fomsn.com/wp-content/uploads/sites/126/2017/11/TP-Link-TL-SG108-Switch.png" alt="TP-Link TL-SG108 Switch" width="531" height="359" /></p>
+
+<h2>Cheap 8 port Gigabit Switch Recommendation 2—Trendnet TEG-S82G Switch</h2>
+<p style="text-align: justify;">Trendnet TEG-S82G 8 port Gigabit switch is a compact, plug and play gigabit switch. It has 8 Gigabit auto-negotiation ports and it utilizes GREENnet technology to reduce power consumption by up to 70%. In addition, Trendnet TEG-S82G switch can boost your home efficiency and eliminate network congestion with Gigabit speeds and total switching capacity of 16 Gbps with Full-Duplex Mode. The price is about $22.99.</p>
+<p style="text-align: center;"><img class="aligncenter wp-image-335" src="http://qingcai.fomsn.com/wp-content/uploads/sites/126/2017/11/Trendnet-TEG-S82G-Switch.jpg" alt="Trendnet TEG-S82G Switch" width="531" height="531" /></p>
+
+<h2>Cheap 8 port Gigabit Switch Recommendation 3—D-Link DGS-1008G Switch</h2>
+<p style="text-align: justify;">D-Link DGS-1008G 8 port Gigabit switch is part of D-Link’s comprehensive family of home devices that make use of D-Link’s Green Technology, providing energy savings, reduced heat, and a longer product life without sacrificing performance or functionality. D-Link DGS-1008G switch supports up to 1 Gbps of dedicated bandwidth per port and up to 2 Gbps bandwidth in full-duplex mode. The price is about $24.99.</p>
+<p style="text-align: center;"><img class="aligncenter wp-image-336" src="http://qingcai.fomsn.com/wp-content/uploads/sites/126/2017/11/D-Link-DGS-1008G-Switch.png" alt="D-Link DGS-1008G Switch" width="537" height="302" /></p>
+
+<h2>Cheap 8 port Gigabit Switch Recommendation 4—Linksys SE3008 Switch</h2>
+<p style="text-align: justify;">Linksys SE3008 8 port Gigabit switch allows you to add up to eight devices to your home network with plug-and-play installation. The Gigabit ports provide 10 times faster connection than ordinary 10/100 Ethernet connections. Linksys SE3008 switch also uses energy-saving technology that power saver detects unused ports to minimize power usage. In addition, its Gigabit ports is auto-sensing which can adjust to maximize data flow rates for 10/100/1000 Mbps. The price is about $37.88.</p>
+<p style="text-align: center;"><img class="aligncenter wp-image-337" src="http://qingcai.fomsn.com/wp-content/uploads/sites/126/2017/11/Linksys-SE3008-Switch.png" alt="Linksys SE3008 Switch" width="538" height="292" /></p>
+
+<h2>Cheap 8 port Gigabit Switch Recommendation 5—TP-Link TL-SG1008D Switch</h2>
+<p style="text-align: justify;">TP-Link TL-SG1008D 8 port Gigabit switch provides you an easy way to make the transition to Gigabit Ethernet. It can Increase the speed of your network server and backbone connections, or make Gigabit to the desktop a reality. Moreover, TP-Link TL-SG1008D switch adopts lower power consumption design. With the innovative energy-efficient technology, the switch can save up to 80% of the power consumption, making it an eco-friendly solution for your home network. This 8 port gigabit switch price is about $19.99.</p>
+<p style="text-align: center;"><img class="aligncenter wp-image-338" src="http://qingcai.fomsn.com/wp-content/uploads/sites/126/2017/11/TP-Link-TL-SG1008D-Switch.png" alt="TP-Link TL-SG1008D Switch" width="534" height="258" /></p>
+
+<h2>Conclusion</h2>
+<p style="text-align: justify;">All the above 8 port Gigabit switches are easy to use. They provide plug and play installations and can save the power consumption. And I hope this article can help you choose the <a href="https://www.fs.com/products/35290.html">best 8 port gigabit switch</a> for your home network.</p>
